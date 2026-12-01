@@ -30,7 +30,13 @@ classifiers = [
     "Topic :: Utilities",
 ]
 
-dependencies = []
+dependencies = [
+    "dazzle-lib>=0.8.2",
+    "dazzle-filekit>=0.5.3",
+    "pywin32>=306; sys_platform == 'win32'",
+    "psutil>=5.9.0",
+    "pywinauto>=0.6.9; sys_platform == 'win32'",
+]
 
 [project.optional-dependencies]
 dev = [

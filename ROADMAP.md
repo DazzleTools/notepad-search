@@ -6,7 +6,7 @@ This file points there so a reader of the tree finds the plan; the issue holds t
 
 ## Now
 
-**v0.1.0 -- search every open Notepad tab and jump to the window.**
+**v0.2.0 -- search every open Notepad tab and jump to the window.** Released 2026-12-01.
 
 - Search live tab text: all words (the default), a quoted phrase, regular expressions, any-of.
 - Show the match in context: the surrounding paragraph by default, or lines before and after (`-A`, `-B`, `-C`), or a number of words.
