@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-01
+
+### Added
+- Traffic tracking (installs, downloads, clones, views) through ghtraf: a daily workflow, badge data in gists, and a stats page at `docs/stats/`. The README's installs badge now shows real data.
+- `docs/platform-support.md`: what notepad-search runs on, why the classic Notepad and other editors are not read, and what each would take.
+- `CONTRIBUTING.md` rewritten: the promises every change keeps, how AI-assisted contributions are welcome and what a pull request must say about them, and what will be refused. A matching pull request template, and `AGENTS.md` for AI coding agents working in the repository.
+
 ## [0.2.0] - 2026-12-01
 
 The first working release.
@@ -41,6 +48,7 @@ The first working release.
 ### Added
 - The project's structure, from git-repokit.
 
-[Unreleased]: https://github.com/DazzleTools/notepad-search/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/DazzleTools/notepad-search/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/DazzleTools/notepad-search/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/DazzleTools/notepad-search/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/DazzleTools/notepad-search/releases/tag/v0.1.0

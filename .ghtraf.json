@@ -1,0 +1,13 @@
+{
+  "owner": "DazzleTools",
+  "repo": "notepad-search",
+  "created": "2026-12-01",
+  "display_name": "notepad-search",
+  "badge_gist_id": "177f8d8e7505a0fa63bf672035e2dedb",
+  "archive_gist_id": "e4ca335c938b19918928a0c68050c94d",
+  "dashboard_dir": "docs/stats",
+  "schema_version": 1,
+  "ci_workflows": [
+    "CI (Python)"
+  ]
+}

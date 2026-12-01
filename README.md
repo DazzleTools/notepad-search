@@ -7,14 +7,14 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL%20v3-green.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
 [![GitHub Discussions](https://img.shields.io/github/discussions/DazzleTools/notepad-search)](https://github.com/DazzleTools/notepad-search/discussions)
-[![Installs](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/djdarcy/PLACEHOLDER/raw/installs.json)](https://dazzletools.github.io/notepad-search/stats/#installs)
-[![Platform](https://img.shields.io/badge/platform-Windows%2011-lightgrey.svg)](https://github.com/DazzleTools/notepad-search)
+[![Installs](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/djdarcy/177f8d8e7505a0fa63bf672035e2dedb/raw/installs.json)](https://dazzletools.github.io/notepad-search/stats/#installs)
+[![Platform](https://img.shields.io/badge/platform-Windows%2011-lightgrey.svg)](docs/platform-support.md)
 
 Search the text of every open Windows 11 Notepad window and tab, and jump to the match.
 
-> **Status: alpha.** Searching, jumping, loading unloaded tabs and minimising work on Windows 11 Notepad; see the [roadmap](ROADMAP.md) for what comes next.
+`notepad-search` is for people who keep dozens of Notepad windows open as working memory. Type a few words, see which tabs contain them with the surrounding text, and bring the right window to the front. It is a plain, deterministic search in the spirit of grep. No AI is used or needed. It is a companion to [notepad-cleanup](https://github.com/DazzleTools/notepad-cleanup), which saves open tabs to disk. Each tool installs and works on its own.
 
-notepad-search is for people who keep dozens of Notepad windows open as working memory. Type a few words, see which tabs contain them with the surrounding text, and bring the right window to the front. It is a plain, deterministic search in the spirit of grep: no AI is used or needed. It is a companion to [notepad-cleanup](https://github.com/DazzleTools/notepad-cleanup), which saves open tabs to disk; each tool installs and works on its own.
+> **Status: alpha.** Searching, jumping, loading unloaded tabs and minimising work on Windows 11 Notepad; see the [roadmap](ROADMAP.md) for what comes next.
 
 ## Installation
 
