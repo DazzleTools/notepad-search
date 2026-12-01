@@ -6,7 +6,8 @@ Thank you for considering contributing to notepad-search!
 
 ### Prerequisites
 
-- Python 3.10+
+- Windows 11
+- Python 3.11+
 - Git
 
 ### Clone and set up
@@ -39,7 +40,7 @@ python scripts/repokit-common/sync-versions.py --check        # every copy agree
 
 1. **Tests are important** -- write tests for new features
 2. **One-offs graduate** -- quick checks in `tests/one-offs/` can be promoted to proper tests
-3. **Cross-platform** -- works on Windows, Linux and macOS
+3. **Windows 11** -- the tool reads Windows 11 Notepad; the parts that do not touch Notepad (matching, context, rendering) stay free of Windows imports so their tests run anywhere
 4. **Clean commits** -- use the conventional commit format
 
 ## Pull Requests

@@ -4,13 +4,17 @@
 [![Release Date](https://img.shields.io/github/release-date/DazzleTools/notepad-search?color=green)](https://github.com/DazzleTools/notepad-search/releases)
 [![PyPI Downloads](https://static.pepy.tech/personalized-badge/notepad-search?period=total&units=international_system&left_color=black&right_color=green&left_text=downloads)](https://pypistats.org/packages/notepad-search)
 [![CI](https://github.com/DazzleTools/notepad-search/actions/workflows/ci-python.yml/badge.svg)](https://github.com/DazzleTools/notepad-search/actions/workflows/ci-python.yml)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL%20v3-green.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
 [![GitHub Discussions](https://img.shields.io/github/discussions/DazzleTools/notepad-search)](https://github.com/DazzleTools/notepad-search/discussions)
 [![Installs](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/djdarcy/PLACEHOLDER/raw/installs.json)](https://dazzletools.github.io/notepad-search/stats/#installs)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](https://github.com/DazzleTools/notepad-search)
+[![Platform](https://img.shields.io/badge/platform-Windows%2011-lightgrey.svg)](https://github.com/DazzleTools/notepad-search)
 
 Search the text of every open Windows 11 Notepad window and tab, and jump to the match.
+
+> **Status: early development.** The search itself is not released yet; see the [roadmap](ROADMAP.md) for what v0.1.0 will do.
+
+notepad-search is for people who keep dozens of Notepad windows open as working memory. Type a few words, see which tabs contain them with the surrounding text, and bring the right window to the front. It is a plain, deterministic search in the spirit of grep: no AI is used or needed. It is a companion to [notepad-cleanup](https://github.com/DazzleTools/notepad-cleanup), which saves open tabs to disk; each tool installs and works on its own.
 
 ## Installation
 
@@ -37,7 +41,8 @@ python -m notepad_search --version
 
 Prerequisites:
 
-- Python 3.10+
+- Windows 11
+- Python 3.11+
 - Git
 
 Setup:

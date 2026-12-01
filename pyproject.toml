@@ -10,7 +10,7 @@ description = "Search the text of every open Windows 11 Notepad window and tab, 
 readme = "README.md"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     {name = "Dustin Darcy", email = "6962246+djdarcy@users.noreply.github.com"},
 ]
@@ -20,10 +20,10 @@ keywords = ["windows", "notepad", "search", "cli", "windows-11"]
 classifiers = [
     "Development Status :: 2 - Pre-Alpha",
     "Environment :: Console",
-    "Intended Audience :: Developers",
-    "Operating System :: OS Independent",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
